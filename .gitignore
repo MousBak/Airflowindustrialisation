@@ -1,0 +1,19 @@
+# Logs Airflow
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Docker
+.env
+
+# macOS
+.DS_Store
+
+# PDF du sujet (optionnel)
+*.pdf
